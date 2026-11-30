@@ -1,0 +1,436 @@
+Nov 30, 2026 12:45:12 PM Vehicle <init>
+INFO: Creating Vehicle: Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Toyota Corolla with Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle <init>
+INFO: Creating Vehicle: Volkswagen Golf
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Volkswagen Golf with Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Volkswagen Golf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle <init>
+INFO: Creating Vehicle: Ford Focus
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Ford Focus with Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Ford Focus
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Ford Focus with Volkswagen Golf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Ford Focus
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Volkswagen Golf
+Nov 30, 2026 12:45:12 PM Vehicle <init>
+INFO: Creating Vehicle: BMW 320d
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing BMW 320d with Volkswagen Golf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for BMW 320d
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Volkswagen Golf
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing BMW 320d with Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for BMW 320d
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle <init>
+INFO: Creating Vehicle: Opel Astra
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Opel Astra with Volkswagen Golf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Opel Astra
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Volkswagen Golf
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Opel Astra with Ford Focus
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Opel Astra
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Ford Focus
+Nov 30, 2026 12:45:12 PM Vehicle <init>
+INFO: Creating Vehicle: Nissan Leaf
+Nov 30, 2026 12:45:12 PM ElectricVehicle <init>
+INFO: Creating ElectricVehicle: Nissan Leaf (40 kWh)
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Nissan Leaf with Volkswagen Golf
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Volkswagen Golf
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Nissan Leaf with Toyota Corolla
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle <init>
+INFO: Creating Vehicle: Tesla Model 3
+Nov 30, 2026 12:45:12 PM ElectricVehicle <init>
+INFO: Creating ElectricVehicle: Tesla Model 3 (75 kWh)
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Tesla Model 3 with Volkswagen Golf
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Volkswagen Golf
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Tesla Model 3 with Toyota Corolla
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Tesla Model 3 with BMW 320d
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for BMW 320d
+Nov 30, 2026 12:45:12 PM Vehicle <init>
+INFO: Creating Vehicle: Renault Zoe
+Nov 30, 2026 12:45:12 PM ElectricVehicle <init>
+INFO: Creating ElectricVehicle: Renault Zoe (52 kWh)
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Renault Zoe with Volkswagen Golf
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Renault Zoe
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Renault Zoe
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Volkswagen Golf
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Renault Zoe with Toyota Corolla
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Renault Zoe
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Renault Zoe
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Renault Zoe with Nissan Leaf
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Renault Zoe
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Renault Zoe
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle <init>
+INFO: Creating Vehicle: Kia EV6
+Nov 30, 2026 12:45:12 PM ElectricVehicle <init>
+INFO: Creating ElectricVehicle: Kia EV6 (77 kWh)
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Kia EV6 with Volkswagen Golf
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Volkswagen Golf
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Kia EV6 with Toyota Corolla
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Kia EV6 with BMW 320d
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for BMW 320d
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing Kia EV6 with Tesla Model 3
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Kia EV6
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle <init>
+INFO: Creating Vehicle: VW ID.3
+Nov 30, 2026 12:45:12 PM ElectricVehicle <init>
+INFO: Creating ElectricVehicle: VW ID.3 (58 kWh)
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing VW ID.3 with Volkswagen Golf
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Volkswagen Golf
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing VW ID.3 with Toyota Corolla
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing VW ID.3 with Tesla Model 3
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for VW ID.3
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle compareTo
+INFO: Comparing VW ID.3 with BMW 320d
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for BMW 320d
+Nov 30, 2026 12:45:12 PM Vehicle getKm
+INFO: Called getKm() for Opel Astra
+Nov 30, 2026 12:45:12 PM Vehicle getKm
+INFO: Called getKm() for Ford Focus
+Nov 30, 2026 12:45:12 PM Vehicle getKm
+INFO: Called getKm() for Volkswagen Golf
+Nov 30, 2026 12:45:12 PM Vehicle getKm
+INFO: Called getKm() for Renault Zoe
+Nov 30, 2026 12:45:12 PM Vehicle getKm
+INFO: Called getKm() for Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle getKm
+INFO: Called getKm() for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle getKm
+INFO: Called getKm() for VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getKm
+INFO: Called getKm() for BMW 320d
+Nov 30, 2026 12:45:12 PM Vehicle getKm
+INFO: Called getKm() for Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle getKm
+INFO: Called getKm() for Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle toString
+INFO: Formatting toString() for Opel Astra
+Nov 30, 2026 12:45:12 PM Vehicle averageKmPerYear
+INFO: Calculating average km per year for Opel Astra
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Opel Astra
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Renault Zoe
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Renault Zoe
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Nissan Leaf
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Nissan Leaf
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for VW ID.3
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for VW ID.3
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Tesla Model 3
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Tesla Model 3
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getBrand
+INFO: Called getBrand() for Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getModel
+INFO: Called getModel() for Kia EV6
+Nov 30, 2026 12:45:12 PM ElectricVehicle getBatteryCapacity
+INFO: Called getBatteryCapacity() for Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle averageKmPerYear
+INFO: Calculating average km per year for Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Opel Astra
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Ford Focus
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Volkswagen Golf
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Renault Zoe
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Renault Zoe
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Toyota Corolla
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for BMW 320d
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Tesla Model 3
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Opel Astra
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Ford Focus
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Volkswagen Golf
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Renault Zoe
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Renault Zoe
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Toyota Corolla
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for BMW 320d
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Tesla Model 3
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getFuelType
+INFO: Called getFuelType() for Opel Astra
+Nov 30, 2026 12:45:12 PM Vehicle getFuelType
+INFO: Called getFuelType() for Ford Focus
+Nov 30, 2026 12:45:12 PM Vehicle getFuelType
+INFO: Called getFuelType() for Volkswagen Golf
+Nov 30, 2026 12:45:12 PM Vehicle getFuelType
+INFO: Called getFuelType() for Renault Zoe
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Renault Zoe
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Renault Zoe
+Nov 30, 2026 12:45:12 PM ElectricVehicle toString
+INFO: Formatting toString() for ElectricVehicle: Renault Zoe
+Nov 30, 2026 12:45:12 PM Vehicle toString
+INFO: Formatting toString() for Renault Zoe
+Nov 30, 2026 12:45:12 PM Vehicle averageKmPerYear
+INFO: Calculating average km per year for Renault Zoe
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Renault Zoe
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Renault Zoe
+Nov 30, 2026 12:45:12 PM Vehicle getFuelType
+INFO: Called getFuelType() for Nissan Leaf
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Nissan Leaf
+Nov 30, 2026 12:45:12 PM ElectricVehicle toString
+INFO: Formatting toString() for ElectricVehicle: Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle toString
+INFO: Formatting toString() for Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle averageKmPerYear
+INFO: Calculating average km per year for Nissan Leaf
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle getFuelType
+INFO: Called getFuelType() for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle toString
+INFO: Formatting toString() for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle averageKmPerYear
+INFO: Calculating average km per year for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle getFuelType
+INFO: Called getFuelType() for VW ID.3
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getFuelType
+INFO: Called getFuelType() for BMW 320d
+Nov 30, 2026 12:45:12 PM Vehicle getFuelType
+INFO: Called getFuelType() for Tesla Model 3
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle getFuelType
+INFO: Called getFuelType() for Kia EV6
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getAge
+INFO: Called getAge() for Opel Astra
+Nov 30, 2026 12:45:12 PM Vehicle getAge
+INFO: Called getAge() for Ford Focus
+Nov 30, 2026 12:45:12 PM Vehicle getAge
+INFO: Called getAge() for Volkswagen Golf
+Nov 30, 2026 12:45:12 PM Vehicle getAge
+INFO: Called getAge() for Renault Zoe
+Nov 30, 2026 12:45:12 PM Vehicle getAge
+INFO: Called getAge() for Nissan Leaf
+Nov 30, 2026 12:45:12 PM Vehicle getAge
+INFO: Called getAge() for Toyota Corolla
+Nov 30, 2026 12:45:12 PM Vehicle getAge
+INFO: Called getAge() for VW ID.3
+Nov 30, 2026 12:45:12 PM Vehicle getAge
+INFO: Called getAge() for BMW 320d
+Nov 30, 2026 12:45:12 PM Vehicle getAge
+INFO: Called getAge() for Tesla Model 3
+Nov 30, 2026 12:45:12 PM Vehicle getAge
+INFO: Called getAge() for Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle applyDiscount
+INFO: Applying 10% discount to Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getBrand
+INFO: Called getBrand() for Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getModel
+INFO: Called getModel() for Kia EV6
+Nov 30, 2026 12:45:12 PM ElectricVehicle getFinalPrice
+INFO: Calculating final price for ElectricVehicle: Kia EV6
+Nov 30, 2026 12:45:12 PM Vehicle getFinalPrice
+INFO: Calculating final price for Kia EV6
